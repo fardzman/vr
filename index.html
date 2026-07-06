@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VR Gaming Club - Enter The Multiverse</title>
+    <!-- Use Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <!-- Background Video Wrapper -->
+    <div class="video-container">
+      <video id="hero-video" muted playsinline preload="auto" loop>
+        <!-- Replace this source with your actual 6-second pre-rendered video -->
+        <source src="./assets/vr-girl-head-turn.mp4" type="video/mp4" />
+      </video>
+      <div class="video-overlay"></div>
+      <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="hero-content">
+      <div class="glass-panel">
+        <h1 class="headline">ENTER THE <span class="neon-text">MULTIVERSE</span></h1>
+        <p class="description">Experience the next generation of immersive gaming. Step into hyper-realistic worlds and unleash your true potential in our premium VR club.</p>
+        <button class="cta-button">
+          <span class="btn-text">Book a Session</span>
+          <span class="btn-glow"></span>
+        </button>
+      </div>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
