@@ -3,7 +3,7 @@ const video = document.getElementById('hero-video');
 // Animation variables
 let targetTime = 0;
 let currentTime = 0;
-const DURATION = 6; // Max video duration in seconds (based on requirements)
+const DURATION = 8; // Max video duration in seconds (based on requirements)
 let isMobile = false;
 
 // Linear interpolation function for smooth scrubbing

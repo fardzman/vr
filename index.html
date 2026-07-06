@@ -9,10 +9,20 @@
     <link rel="stylesheet" href="./style.css">
   </head>
   <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="logo">AETHR <span class="neon-text">VR</span></div>
+      <nav class="nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#multiverse">Multiverse</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <button class="nav-cta">Join Now</button>
+    </header>
+
     <!-- Background Video Wrapper -->
     <div class="video-container">
       <video id="hero-video" muted playsinline preload="auto" loop>
-        <!-- Replace this source with your actual 6-second pre-rendered video -->
         <source src="./assets/vr-girl-head-turn.mp4" type="video/mp4" />
       </video>
       <div class="video-overlay"></div>
@@ -20,16 +30,114 @@
     </div>
 
     <!-- Main Content -->
-    <main class="hero-content">
-      <div class="glass-panel">
-        <h1 class="headline">ENTER THE <span class="neon-text">MULTIVERSE</span></h1>
-        <p class="description">Experience the next generation of immersive gaming. Step into hyper-realistic worlds and unleash your true potential in our premium VR club.</p>
-        <button class="cta-button">
-          <span class="btn-text">Book a Session</span>
-          <span class="btn-glow"></span>
-        </button>
-      </div>
+    <main>
+      <!-- Hero Section -->
+      <section class="hero-content">
+        <div class="glass-panel">
+          <h1 class="headline">ENTER THE <span class="neon-text">MULTIVERSE</span></h1>
+          <p class="description">Experience the next generation of immersive gaming. Step into hyper-realistic worlds and unleash your true potential in our premium VR club.</p>
+          <button class="cta-button">
+            <span class="btn-text">Book a Session</span>
+            <span class="btn-glow"></span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section id="experience" class="section experience-section">
+        <h2 class="section-title">Beyond <span class="neon-text">Reality</span></h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>8K Haptic Immersion</h3>
+            <p>Feel every impact and breeze with our full-body haptic suits and ultra-high resolution headsets.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Omni-Treadmills</h3>
+            <p>Walk, run, and jump endlessly in any direction without leaving your platform.</p>
+          </div>
+          <div class="feature-card">
+            <h3>Zero Latency</h3>
+            <p>Powered by quantum-edge servers, our VR experience ensures absolutely zero motion sickness.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multiverse Games Section -->
+      <section id="multiverse" class="section multiverse-section">
+        <h2 class="section-title">Explore the <span class="neon-text">Worlds</span></h2>
+        <div class="games-grid">
+          <div class="game-card cyberpunk-bg">
+            <div class="game-info">
+              <h3>Neon Dreams</h3>
+              <p>Action RPG</p>
+            </div>
+          </div>
+          <div class="game-card fantasy-bg">
+            <div class="game-info">
+              <h3>Elder Realms</h3>
+              <p>Fantasy MMO</p>
+            </div>
+          </div>
+          <div class="game-card horror-bg">
+            <div class="game-info">
+              <h3>Void Terror</h3>
+              <p>Survival Horror</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section id="pricing" class="section pricing-section">
+        <h2 class="section-title">Access <span class="neon-text">Tiers</span></h2>
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <h3>Rookie</h3>
+            <div class="price">$25<span>/hr</span></div>
+            <ul>
+              <li>Standard VR Headset</li>
+              <li>Basic Controllers</li>
+              <li>Access to 50+ Games</li>
+            </ul>
+            <button class="cta-button small">Select</button>
+          </div>
+          <div class="pricing-card elite">
+            <div class="badge">Most Popular</div>
+            <h3>Pro</h3>
+            <div class="price">$45<span>/hr</span></div>
+            <ul>
+              <li>8K Elite Headset</li>
+              <li>Full Haptic Suit</li>
+              <li>Omni-Treadmill</li>
+              <li>Access to All Games</li>
+            </ul>
+            <button class="cta-button small">Select</button>
+          </div>
+          <div class="pricing-card">
+            <h3>Squad</h3>
+            <div class="price">$150<span>/hr</span></div>
+            <ul>
+              <li>Up to 4 Players</li>
+              <li>Pro Gear Setup</li>
+              <li>Private Room</li>
+              <li>Free Drinks</li>
+            </ul>
+            <button class="cta-button small">Select</button>
+          </div>
+        </div>
+      </section>
     </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="logo">AETHR <span class="neon-text">VR</span></div>
+        <p>Your gateway to the next dimension.</p>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Aethr VR Gaming Club. All rights reserved.</p>
+      </div>
+    </footer>
 
     <script type="module" src="./main.js"></script>
   </body>
